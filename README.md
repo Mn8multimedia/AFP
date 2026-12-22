@@ -4,7 +4,7 @@
 
 **One campaign brief. Three products. 18 localized social posts.** When a headline changes just before launch, which ads need another review? This proof of concept gives a creative team a way to rebuild the campaign, identify exactly what changed and hand the next revision to a teammate or AI agent.
 
-[**Watch the narrated walkthrough**](docs/demo.mp4) · [Captions](docs/demo.srt) · [Run the Studio locally](START_HERE.md#run-the-presentations) · [AI handoff](skills/campaign-review/SKILL.md) · [Technical guide](docs/wiki/README.md)
+[**Watch the 3:26 campaign walkthrough**](https://enkaiinteractive.com/CAS/studio89/presentation.mp4) · [Captions (VTT)](https://enkaiinteractive.com/CAS/studio89/presentation.vtt) · [Run the Studio locally](START_HERE.md#run-the-presentations) · [AI handoff](skills/campaign-review/SKILL.md) · [Technical guide](docs/wiki/README.md)
 
 [![Savia Citrus campaign. A yellow spray bottle surrounded by lemon slices and water, with the headline “Freshly clean.”](frontend/public/citrus-hero.jpg)](https://enkaiinteractive.com/CAS/)
 
@@ -43,7 +43,15 @@ You can run all three steps yourself or assign them to separate agents. The repo
 
 ## Try the Savia campaign
 
-The [demo](docs/demo.mp4) opens with a silent preview of Citrus and Bloom. At **0:20**, narration begins with an earlier two-product example. The local sample includes all three products.
+Open a campaign in your browser and select **Present** to start the guided tour with sound.
+
+| Campaign | What to try |
+| --- | --- |
+| [Citrus](https://enkaiinteractive.com/CAS/review89/s/r07.html?lang=en) | Switch to [Italian](https://enkaiinteractive.com/CAS/review89/s/r07.html?lang=it&rev=99) and compare the headlines and narration. |
+| [Bloom](https://enkaiinteractive.com/CAS/review89/s/CAS/bloom/r2.html?study=a&lang=en) | Follow the body wash from the opening scene to the short films. |
+| [Casa Viva](https://enkaiinteractive.com/CAS/review89/s/casa82.html?experience=casa-viva&lang=en) | Explore the bamboo toothbrush in 3D and inspect the material details. |
+
+The hosted Studio includes additional languages, films and interactive scenes. The local exercise focuses on English and Mexican Spanish. The [earlier offline demo](docs/demo.mp4) and [its captions](docs/demo.srt) cover a two-product example.
 
 - [Review the designs in the Studio](START_HERE.md#run-the-presentations) with the [presenter guide](docs/wiki/tour.md).
 - [Rebuild the 18 PNGs with Python](#run-from-the-repository-root). The supplied campaign runs offline after setup and requires no API key.
@@ -107,4 +115,4 @@ Pillow renders text separately from the photograph. The layout uses Georgia and 
 
 Use `--export outputs` for campaign folders or `--export hub` for a local Studio snapshot. These are the two supported destinations. Keep credentials, prompts, customer exports and review history private.
 
-[Release checklist](RELEASE.md) · [Enkai Systems](https://enkaisystems.com/) · [Enkai Interactive](https://enkaiinteractive.com/)
+[Release checklist](RELEASE.md) · [Live Studio](https://enkaiinteractive.com/CAS/)
