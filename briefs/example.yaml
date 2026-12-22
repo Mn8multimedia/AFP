@@ -1,0 +1,17 @@
+campaign_id: example_refresh
+market:
+  region: Mexico
+  locale: es-MX
+  language: Spanish
+audience: "Urban parents aged 25-40 who shop for household essentials"
+message:
+  en: "Fresh starts, every day."
+products:
+  - id: citrus_cleaner
+    name: Citrus All-Purpose Cleaner
+    description: bottle of lemon-scented kitchen spray cleaner
+    visual_style: bright kitchen, natural light
+  - id: bamboo_toothbrush
+    name: Bamboo Toothbrush
+    description: eco-friendly bamboo toothbrush with soft bristles
+    visual_style: clean bathroom, soft pastel tones

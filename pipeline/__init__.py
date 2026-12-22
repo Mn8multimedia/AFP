@@ -1,0 +1,1 @@
+"""Local campaign brief validation."""

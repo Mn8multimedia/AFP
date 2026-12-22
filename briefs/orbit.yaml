@@ -1,0 +1,17 @@
+campaign_id: orbit_paper
+market:
+  region: Canada
+  locale: en-CA
+  language: English
+audience: Design students who sketch outdoors
+message:
+  en: "Take an idea outside."
+products:
+  - id: field_book
+    asset: field_book/sample.png
+    name: Field Book
+    description: Indigo sketchbook with a warm orange band
+  - id: ink_pen
+    name: Ink Pen
+    description: A slim refillable orange pen with a stainless steel clip
+    visual_style: studio still life on a pale lavender surface
