@@ -1,6 +1,6 @@
 > ## Updated December 24-25, 2026: start with the improved version
 > This is the improved version of the December 21 submission and the one to review first.
-> **[Open the improved live showcase](https://enkaiinteractive.com/CAS/)** · [Flagship presentation with soundtrack](https://enkaiinteractive.com/CAS/lab/flagship.html) · [What changed since December 21](#what-changed-since-december-21) · [Gallery](#showcase-gallery) · [Reviewer notes](#reviewer-notes)
+> **[Open the improved live showcase](https://enkaiinteractive.com/CAS/)** · [Flagship presentation with soundtrack](https://enkaiinteractive.com/CAS/lab/flagship.html) · [GenAI from start to finish](#genai-from-start-to-finish) · [What changed since December 21](#what-changed-since-december-21) · [Gallery](#showcase-gallery) · [Reviewer notes](#reviewer-notes)
 >
 > <sub>Looking for the original? The December 21, 2026 submission is archived here: [submission-2026-12-21](https://github.com/Mn8multimedia/AFP/tree/submission-2026-12-21). The public history of this repository starts on December 22; the December 21 original is preserved in that archive.</sub>
 
@@ -16,6 +16,21 @@
 
 *Savia Citrus · Savia Bloom · Casa Viva*  
 Created by Anthony Bonnet
+
+## GenAI from start to finish
+
+The goal of this project is to show creative execution of AI workflows and systems working across systems: several tools chained into one campaign, from the first text prompt to a finished, directable experience. Layout, typography, exports and animation timing stay deterministic code, so a reviewer can reproduce them. The table follows the chain and says where to try each stage.
+
+| Stage | What AI made | Where to see or try it | Limit |
+| --- | --- | --- | --- |
+| Text prompts to images | Campaign images for Bloom, Citrus and Casa Viva, and the lemonlimey style frames | The [gallery](#showcase-gallery); the flagship credits (button "CC Attribution" at <https://enkaiinteractive.com/CAS/lab/flagship.html>). The pipeline also has an OpenAI image adapter for missing assets: [`pipeline/providers.py`](pipeline/providers.py) | The image generators are not recorded. Live API image generation is unverified (see M6). |
+| Images to 3D assets | Not run in the live demo. The flagship models can be downloaded as GLB files | Flagship, "Download the hero can (GLB)" and "Download this study (GLB)" in the Material studio chapter; the 3D section of <https://enkaiinteractive.com/CAS/features.html> | The cans are procedural (see the asset sources below). The site states that image-to-3D creation uses separate tools; the generator is not recorded here. The Material Lab's maps from an image are a procedural estimate, not AI. |
+| Animation | Not AI: scroll-driven 3D animation in code, with motion presets (Suspended, Dreamlike, Slow Motion, Organic, Energetic, Hyperspeed, Own speed) | Flagship, "Director" panel, "Motion" | Procedural. |
+| Music | An original track, "Botanical Awakening", made with Suno | Flagship: choose "Sound on". The Director panel has a "Music" level | One fixed track. The site does not swap tracks or regenerate music. |
+| Multilingual voice-over | Narration with the Kokoro voice model in English, Mexican Spanish, French, Italian and Portuguese | Bloom has a Language control (English, Mexican Spanish). Citrus plays five languages: [`r07.html?lang=it`](https://enkaiinteractive.com/CAS/review89/s/r07.html?lang=it) (also `en`, `es-MX`, `fr`, `pt`). The Studio's Voice-over Studio, <https://enkaiinteractive.com/CAS/?workspace&step=voice>, keeps review sessions by product, language and format | The clips were generated beforehand with Kokoro on a local machine, and the site plays them. New lines are made in the local studio, not in the browser. I did not listen to every clip. |
+| Creative Director | Not a generator: it re-renders existing assets live | Flagship "Director": title, product name, can artwork (including your own picture), label material, lighting, background, liquid look, wind, music, effects and narration levels, motion; save, restore, export and load presets. Bloom has colour studies A to C | Changes the look and timing of existing assets. It makes no AI request. |
+
+The live demo directs and reviews AI-made assets. It does not call a generator and makes no paid requests. New images, music and voice are made in external tools or the local studio.
 
 ## What changed since December 21
 
@@ -197,7 +212,7 @@ The Studio makes no paid generation requests.
 
 ## Reviewer notes
 
-### Adobe minimum requirements
+### Minimum requirements from the brief
 
 Ten of the eleven minimum requirements are met and were checked by running the code. One, generating missing assets with a GenAI image model, is implemented but has no live output. Missing-asset behavior was tested with offline placeholders and simulated provider responses.
 
@@ -223,7 +238,7 @@ One item a reviewer should know (music and voice rights are in [their own sectio
 
 - Creative Director interface (copy, logos, fonts, colours, layout, artwork, scene timing, music, checkpoints, restore): <https://enkaiinteractive.com/CAS/?workspace>
 - Multi-language voice-over swapping (sessions by product, language and format; take comparison): <https://enkaiinteractive.com/CAS/?workspace&step=voice>
-- Custom AI music: the flagship presentation plays the owner's own "Botanical Awakening" track (rights: [see above](#music-and-voice-rights)). Sound starts on the first click: <https://enkaiinteractive.com/CAS/lab/flagship.html>
+- Custom AI music: the flagship presentation plays an original track, "Botanical Awakening" (rights: [see below](#music-and-voice-rights)). Sound starts on the first click: <https://enkaiinteractive.com/CAS/lab/flagship.html>
 - AI image to 3D model workflow (image-to-model examples, GLB previews, optimized-asset comparisons): <https://enkaiinteractive.com/CAS/features.html>, and the Material Lab at <https://enkaiinteractive.com/CAS/lab/>
 - Immersive WebGL showcases: lemonlimey flagship (link above), [Bloom](https://enkaiinteractive.com/CAS/review89/s/CAS/bloom/r2.html?study=a&lang=en), [Citrus](https://enkaiinteractive.com/CAS/review89/s/r07.html?lang=en), [Casa Viva](https://enkaiinteractive.com/CAS/review89/s/casa82.html?experience=casa-viva&lang=en)
 - Material Studio: the "Material studio" chapter of the lemonlimey flagship presentation, with its viewport controls. It is a chapter of the flagship page, not the separate Material Lab page.
