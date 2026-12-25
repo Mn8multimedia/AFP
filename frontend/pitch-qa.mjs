@@ -1,0 +1,77 @@
+import { chromium } from "playwright";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+const base=process.env.QA_URL||"http://127.0.0.1:5267/";
+assert.equal(new URL(base).hostname,"127.0.0.1");
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH});
+try{
+for (const width of [1440,390,320]){
+ const p=await browser.newPage({viewport:{width,height:width===390?844:900}});
+ p.setDefaultTimeout(15000);
+ await p.route("**/*",r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());
+ const errors=[];
+ p.on("pageerror",e=>errors.push(e.message));
+ p.on("response",r=>{if(r.status()>=400)errors.push(r.url())});
+ await p.goto(base);
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,"overflow "+width);
+ await p.locator("#notes summary").click();
+ await p.locator("#extras summary").click();
+ await p.locator("#extras select").first().selectOption("hibiscus_wash");
+ await p.locator("#extras select").last().selectOption("9x16");
+ await p.waitForFunction(()=>[...document.querySelectorAll(".comparison img")].every(i=>i.src.includes("hibiscus_wash/9x16") && i.complete && i.naturalWidth===1080));
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,"overflow "+width);
+ await p.locator(".study button").click();
+ await p.locator(".study canvas").waitFor();
+ await p.locator(".study button").click();
+ for(const product of ["citrus_cleaner","hibiscus_wash","bamboo_toothbrush"])for(const locale of ["en","es-MX"]){
+ const path=base+"?pitch="+product+"&lang="+locale;
+ console.log(width,product,locale); await p.goto(path);
+ await p.locator(".pitchGrid button").first().waitFor();
+ assert.equal(await p.locator(".pitchGrid button").count(),8);
+ await p.waitForFunction(()=>[...document.images].every(i=>i.complete && i.naturalWidth>0)).catch(async e=>{console.log(await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src)));throw e});
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,"overflow "+width);
+ assert.equal(await p.locator("nav a").count(),4);
+ if(process.env.QA_DIR && locale==="en" && product==="hibiscus_wash") await p.screenshot({path:process.env.QA_DIR+"/"+width+"hero.jpg"});
+ const core = await p.locator("#formats a[download]").allInnerTexts();
+ assert.equal(core.length,3);
+ for (const ratio of ["1:1","9:16","16:9"]) assert(core.some(x=>x.includes(ratio)));
+ if(product==="hibiscus_wash") assert.equal(await p.locator(".bloomFrame").count(),3);
+ await p.locator(".pauseBanner").click();
+ const deck=p.locator("dialog.casSlides");
+ await p.getByRole("button",{name:"Present",exact:true}).click();
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,"overflow "+width);
+ await p.keyboard.press("ArrowRight");
+ assert.match(await deck.locator("span").innerText(),/^2 \/ 8/);
+ await p.keyboard.press("End");
+ assert.match(await deck.locator("span").innerText(),/^8 \/ 8/);
+ await p.waitForFunction(()=>document.querySelector("dialog[open] img")?.naturalWidth>0);
+ await p.keyboard.press("Escape");
+ assert.equal(await deck.isVisible(),false);
+ await p.locator(".pitchGrid button").nth(2).click();
+ assert.match(await p.locator("#inspect h3").innerText(),/1920 × 1080/);
+ await p.locator(".pitch summary").click();
+ const button=v=>p.getByRole("button",{name:v,exact:true});
+ const counts=p.locator(".decisions [aria-live]");
+ await button("Keep").click();
+ await p.getByText("Keep 1 · Revise 0 · Skip 0",{exact:true}).waitFor();
+ await p.reload();
+ await p.getByText("Keep 1 · Revise 0 · Skip 0",{exact:true}).waitFor();
+ await p.locator(".choices button").first().click();
+ await button("Revise").click();
+ await p.getByText("Keep 0 · Revise 1 · Skip 0",{exact:true}).waitFor();
+ await button("Skip").click();
+ await p.getByText("Keep 0 · Revise 1 · Skip 1",{exact:true}).waitFor();
+ const event=p.waitForEvent("download");
+ await p.getByText(/Export decision history/).click();
+ const data=JSON.parse(await readFile(await (await event).path(),"utf8"));
+ assert.equal(data.history.length,3);
+ assert(data.key.endsWith(product+"/"+locale));
+ assert.equal(data.history[0].hash,data.history[1].hash);
+ assert.match(await counts.innerText(),/Revise 1/);
+ if(process.env.QA_DIR && locale==="en")await p.screenshot({path:process.env.QA_DIR+"/"+width+product+".jpg",fullPage:true});
+ }
+ assert.deepEqual(errors,[]);
+ console.log(width,"PASS three products, languages, gallery, persistence, corrections, export");
+ await p.close();
+}
+}finally{await browser.close()}

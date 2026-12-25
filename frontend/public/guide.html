@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Savia · Inside the campaign</title>
+<link rel="icon" href="./favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 5vw 3em;max-width:1500px;background:#faf6ea;color:#10392e;font:17px/1.55 system-ui}
+a{color:inherit;text-underline-offset:4px}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em;padding:1.4em 0;font-size:.9em}
+header{background:linear-gradient(90deg,#290414eb,transparent 76%),url(./immersive/bloom.webp) 69% center/cover;color:#fff8e6;border-radius:20px;padding:5vw}
+h1,h2{font:normal clamp(38px,5vw,84px)/1 Georgia,serif;letter-spacing:-.045em;margin:.4em 0}
+i{color:#ffd29e}h2{font-size:clamp(32px,3vw,50px)}p{max-width:55ch}small{font-size:.73em;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:3em 0;border-bottom:1px solid #10392e38}
+img{display:block;width:100%;max-height:480px;object-fit:contain;background:#f1ebda;border-radius:14px}
+section:nth-child(even) img{order:-1}
+@media(max-width:690px){section{display:flex;flex-direction:column;align-items:stretch;padding:1.8em 0}header{padding:2em 1em;background-position:63% center}h1{font-size:9vw}nav{font-size:13px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<nav><a href="./">← Creative Automation Studio</a><a href="./run/index.html">View all 18 posts ↗</a></nav>
+<header><small>Savia / Mexico</small><h1>One brief.<br><i>Three products.</i></h1><p>Fresh starts, every day.<br><span lang="es-MX">Un nuevo comienzo cada día.</span></p></header>
+<main>
+<section><div><small>01 / Art direction</small><h2>Follow the bottle.</h2>
+<p>The brief targets parents in Mexico shopping for household essentials. For Citrus, the spray trigger and label need to stay visible as the photo moves from a square post to a vertical story.</p>
+<p>Open Citrus, choose <b>Present</b> and press the right arrow twice. Compare the placement of the headline in each frame. Press Escape to return.</p>
+<a href="./?pitch=citrus_cleaner">Present Citrus ↗</a></div>
+<img src="./run/citrus_cleaner/16x9/en.png" alt="Citrus landscape post with English campaign message"></section>
+<section><div><small>02 / Localization</small><h2>Make room for Spanish.</h2>
+<p>Each product has a named source photo. The pipeline places translated copy on the layout separately, so a change to a headline can reuse the image. Three products in two languages and three formats produce 18 posts.</p>
+<p>Check the Spanish product name above the headline, then compare the <a href="./run/hibiscus_wash/1x1/en.png">English square</a>.</p>
+<a href="./?pitch=hibiscus_wash&amp;lang=es-MX">Explore Bloom in Spanish ↗</a></div>
+<img src="./run/hibiscus_wash/1x1/es-MX.png" alt="Gel de baño de hibisco in a square Spanish ad"></section>
+<section><div><small>03 / Editorial review</small><h2>Keep a record.</h2>
+<p>The separate Studio gallery has eight placements per product and language, 48 cards in all. Open Bamboo, choose <b>Review creative</b> and mark a layout Revise. Reopen it, choose Keep and export the history to see both decisions.</p>
+<p>Choices stay in this browser. You can review and download examples without signing in.</p>
+<a href="./?pitch=bamboo_toothbrush">Review Bamboo ↗</a></div>
+<img src="./run/bamboo_toothbrush/9x16/en.png" alt="Bamboo toothbrush story in English"></section>
+<section><div><small>04 / Evidence</small><h2>Where did the images come from?</h2></div>
+<div><p>The <a href="./run/manifest.json">campaign record</a> shows three supplied images reused. In a separate <a href="./run/fixture.json">mock exercise</a>, three missing inputs produce synthetic test images. The next run retrieves all three from cache. This demo made no live model requests.</p>
+<a href="./">Return to Studio ↗</a></div></section>
+</main>
+<footer>Created by Anthony <a href="https://enkaiinteractive.com/">Enkai Interactive ↗</a></footer>
+</body></html>

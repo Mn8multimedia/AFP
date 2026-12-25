@@ -1,0 +1,23 @@
+{
+  "name": "campaign-presentation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview",
+    "qa": "node pitch-qa.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "idb-keyval": "^6.3.0",
+    "playwright": "^1.59.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

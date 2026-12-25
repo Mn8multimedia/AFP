@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:19,900
+[Silent walkthrough of the private Citrus and Bloom showcases]
+
+2
+00:00:20,000 --> 00:00:25,121
+Imagine a team launching two everyday
+products in Mexico. They have a cleaner
+
+3
+00:00:25,121 --> 00:00:30,176
+photograph, but the toothbrush is missing.
+This campaign takes one new image
+
+4
+00:00:30,176 --> 00:00:34,247
+from a creative brief through twelve
+localized advertisements.
+
+5
+00:00:35,000 --> 00:00:40,224
+Start in the project folder with Python
+three twelve. Activate a virtual
+
+6
+00:00:40,224 --> 00:00:45,734
+environment, install the pinned
+dependencies, and run the plan command.
+This
+
+7
+00:00:45,734 --> 00:00:51,101
+walkthrough uses an existing environment.
+Planning requires no credentials.
+
+8
+00:00:52,000 --> 00:00:56,869
+The brief provides the market, audience,
+copy, and two distinct product
+
+9
+00:00:56,869 --> 00:01:01,873
+identifiers. The resolver checks local
+files first. It keeps the supplied
+
+10
+00:01:01,873 --> 00:01:06,877
+citrus photograph and requests a new image
+only for the bamboo toothbrush.
+
+11
+00:01:08,000 --> 00:01:13,485
+Here is the exact prompt assembled by
+Python. The brief specifies two brushes,
+
+12
+00:01:13,485 --> 00:01:18,971
+ivory bristles, and a fluted ceramic cup.
+Framing matters because the headline
+
+13
+00:01:18,971 --> 00:01:21,887
+will sit near the bottom of the square ad.
+
+14
+00:01:23,000 --> 00:01:28,746
+I used the authenticated Codex image tool
+once with that prompt. This is the
+
+15
+00:01:28,746 --> 00:01:34,343
+actual returned image. Both brush tips and
+the base are visible. The agent
+
+16
+00:01:34,343 --> 00:01:38,447
+handled generation. Python did not call a
+paid service.
+
+17
+00:01:39,000 --> 00:01:44,289
+The agent passed the returned file
+directly to the build command. The
+pipeline
+
+18
+00:01:44,289 --> 00:01:49,244
+checked the dimensions, recorded the
+prompt and file digest, and kept the
+
+19
+00:01:49,244 --> 00:01:53,462
+original. A smaller Web P derivative is
+available for delivery.
+
+20
+00:01:54,000 --> 00:01:59,320
+Here are the actual English placements.
+The square uses a low headline strip.
+
+21
+00:01:59,320 --> 00:02:04,503
+The story separates the wordmark from the
+message. The landscape reserves a
+
+22
+00:02:04,503 --> 00:02:08,322
+side column so the lettering stays clear
+of the brushes.
+
+23
+00:02:09,000 --> 00:02:13,988
+Switching to Mexican Spanish changes both
+the headline and product label. The
+
+24
+00:02:13,988 --> 00:02:18,592
+renderer reflows the longer message
+independently of the photo. A human
+
+25
+00:02:18,592 --> 00:02:23,197
+reviewer still needs to approve the
+language, rights, and final framing.
+
+26
+00:02:24,000 --> 00:02:29,074
+Replay compares the stored master with its
+record and rebuilds the ads. All
+
+27
+00:02:29,074 --> 00:02:34,214
+twelve file hashes matched in this
+environment. As a negative test, changing
+
+28
+00:02:34,214 --> 00:02:38,487
+one file in a disposable extraction caused
+the pipeline to stop.
+
+29
+00:02:39,000 --> 00:02:44,061
+The offline library lets a reviewer
+compare runs, inspect the original, and
+
+30
+00:02:44,061 --> 00:02:48,788
+download twelve organized ads. The source
+package includes a synthetic
+
+31
+00:02:48,788 --> 00:02:53,915
+example. The photographic campaign stays
+private while creative approval and
+
+32
+00:02:53,915 --> 00:02:56,046
+distribution rights are pending.
+

@@ -1,0 +1,214 @@
+.pitch {
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 5vw 80px;
+  color: #063b30;
+}
+.pitch nav,
+.pitchLinks,
+.choices,
+.swatches,
+.swatches span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.pitch nav {
+  padding: 24px 0;
+}
+.pitch nav a:first-child {
+  margin-right: auto;
+}
+.pitchHero,
+.inspection,
+.decisions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4vw;
+  align-items: center;
+}
+.pitchHero {
+  background: #fff8e6;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.pitchHero > div {
+  padding: 6% 0 6% 10%;
+}
+.pitchHero img {
+  width: 100%;
+  height: clamp(420px, 40vw, 640px);
+  object-fit: cover;
+}
+.pitchHero h3 {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+.pitch section {
+  padding: 48px 0;
+  border-bottom: 1px solid #063b3022;
+}
+.pitch h2 {
+  margin: 16px 0 25px;
+  text-wrap: balance;
+}
+.pitch small,
+.decisions small {
+  color: #476356;
+}
+.pitchLinks {
+  margin: 18px 0;
+}
+.pitchLinks a,
+.pitchLinks button,
+.choices button {
+  padding: 12px 18px;
+  background: #e8eee8;
+  color: #063b30;
+  border-radius: 24px;
+  font-size: 14px;
+}
+.pitch .pitchLinks a:first-child,
+.pitchLinks button:first-child,
+.choices button[aria-pressed="true"] {
+  background: #063b30;
+  color: white;
+}
+.choices button {
+  font-size: 13px;
+  padding: 9px 12px;
+}
+.pauseBanner {
+  float: right;
+}
+.ribbon {
+  overflow: hidden;
+  margin-top: 24px;
+}
+.ribbon > div {
+  display: flex;
+  width: 200%;
+  animation: adscroll 32s linear infinite;
+}
+.ribbon img {
+  width: 25%;
+  flex: none;
+}
+@keyframes adscroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ribbon > div {
+    animation: none;
+  }
+  .pauseBanner {
+    display: none;
+  }
+}
+.pitchGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 16px;
+}
+.pitchGrid button {
+  display: grid;
+  text-align: left;
+  font-size: 14px;
+}
+.pitchGrid img,
+.decisions img,
+.wipe img {
+  background: #f3f2ec;
+  width: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+}
+.pitchGrid img {
+  height: clamp(180px, 19vw, 300px);
+  padding: 10px;
+}
+.pitchGrid [aria-pressed="true"] img {
+  outline: 2px solid #063b30;
+  outline-offset: 3px;
+}
+.wipe {
+  position: relative;
+  overflow: hidden;
+}
+.wipe img,
+.decisions img {
+  height: min(52vh, 480px);
+}
+.wipe img + img,
+.wipe i {
+  position: absolute;
+  inset: 0;
+}
+.wipe i {
+  width: 2px;
+  background: white;
+  box-shadow: 0 0 4px #0008;
+}
+.inspection input {
+  width: 100%;
+  accent-color: #063b30;
+}
+.swatches i {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #063b3022;
+}
+.pitch details {
+  background: transparent;
+  padding: 0;
+}
+.pitch summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.decisions {
+  margin: 18px 0 38px;
+}
+.decisions p {
+  font-size: 15px;
+}
+@media (max-width: 850px) {
+  .pitchGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pitchHero,
+  .inspection,
+  .decisions {
+    grid-template-columns: 1fr;
+  }
+  .pitchHero > div {
+    padding: 28px 22px 0;
+  }
+  .pitchHero img {
+    height: auto;
+  }
+  .ribbon > div {
+    width: 400%;
+  }
+  .decisions img {
+    height: 32vh;
+  }
+  .pitch section {
+    padding: 32px 0;
+  }
+  .pitch nav {
+    font-size: 13px;
+  }
+  .pitchLinks {
+    gap: 6px;
+  }
+  .pitchLinks a,
+  .pitchLinks button {
+    padding: 10px 13px;
+  }
+}

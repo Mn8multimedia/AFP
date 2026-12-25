@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "accessed": "2026-12-19",
+  "sources": {
+    "express": "https://certifiedprofessional.adobe.com/express",
+    "meta": "https://www.facebook.com/business/ads-guide/",
+    "google": "https://support.google.com/google-ads/answer/7005917",
+    "googleAssets": "https://support.google.com/google-ads/answer/9050310",
+    "linkedin": "https://business.linkedin.com/advertise/ads/ads-guide/single-image-ads",
+    "tiktok": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+    "wcag": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "proximity": "https://www.nngroup.com/articles/gestalt-proximity/",
+    "design": "https://www.nngroup.com/articles/principles-visual-design/",
+    "type": "https://practicaltypography.com/",
+    "web": "https://web.dev/learn/performance/image-performance",
+    "openai": "https://developers.openai.com/api/docs/guides/image-generation/",
+    "firefly": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
+    "gemini": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "agents": "https://antigravity.google/docs/get-started",
+    "codex": "https://developers.openai.com/codex/guides/agents-md/",
+    "native": "https://learn.chatgpt.com/docs/image-generation?surface=cli",
+    "auth": "https://learn.chatgpt.com/docs/auth"
+  },
+  "rules": [
+    [
+      "professional",
+      "express",
+      "Balance scale, color harmony and contrast. Use thirds, negative space and proximity to guide attention. Repeat aligned shapes for rhythm, movement and unity."
+    ],
+    [
+      "professional",
+      "type",
+      "Fit the English headline and keep the product label subordinate."
+    ],
+    [
+      "professional",
+      "proximity",
+      "Group the label and headline on one axis."
+    ],
+    [
+      "professional",
+      "design",
+      "Check visual emphasis at thumbnail size."
+    ],
+    [
+      "internal",
+      "wcag",
+      "Check flat panel ink at 4.5 to 1. This is a conservative design target, not a compliance verdict."
+    ],
+    [
+      "internal",
+      "web",
+      "Compare decoded web alternatives against PNG. Inspect edges before approval."
+    ],
+    [
+      "brand",
+      "brief",
+      "Use the approved English message verbatim on campaign posts."
+    ],
+    [
+      "judgment",
+      "express",
+      "Review local cultural context, cropping, product likeness and legal clearance."
+    ],
+    [
+      "requirement",
+      "google",
+      "Landscape minimum 600 × 314."
+    ],
+    [
+      "recommendation",
+      "googleAssets",
+      "Supply clean art and manage copy and logo separately."
+    ],
+    [
+      "requirement",
+      "linkedin",
+      "Horizontal minimum 640 × 360 and file limit 5 MB."
+    ],
+    [
+      "recommendation",
+      "linkedin",
+      "Use 1200 × 628 for landscape."
+    ],
+    [
+      "internal",
+      "meta",
+      "Access blocked. Feed and Reels dimensions are provisional examples only."
+    ],
+    [
+      "judgment",
+      "tiktok",
+      "Check placement template for caption, anchor and region before video delivery."
+    ]
+  ],
+  "placements": {
+    "9x16": {
+      "w": 1080,
+      "h": 1920,
+      "layout": "bottom",
+      "size": "1024x1536",
+      "direction": "Portrait. Entire subject in central two thirds with room above and below.",
+      "placement": "Story · internal"
+    },
+    "1x1": {
+      "w": 1080,
+      "h": 1080,
+      "layout": "bottom",
+      "size": "1024x1024",
+      "direction": "Square. Centered product with clear space above and below.",
+      "placement": "Square · internal"
+    },
+    "16x9": {
+      "w": 1920,
+      "h": 1080,
+      "layout": "left",
+      "size": "1536x1024",
+      "direction": "Landscape. Frame an intimate environmental portrait with the product near center.",
+      "placement": "Wide · internal"
+    },
+    "4x5": {
+      "w": 1440,
+      "h": 1800,
+      "layout": "top",
+      "size": "1024x1536",
+      "direction": "Daylight detail with centered focal point and generous lateral space.",
+      "placement": "Feed · provisional"
+    },
+    "reels": {
+      "w": 1440,
+      "h": 2560,
+      "layout": "bottom",
+      "size": "1024x1536",
+      "direction": "Tall establishing shot with clear headroom, keep subject away from UI edges.",
+      "placement": "Reels · provisional"
+    },
+    "google": {
+      "w": 1200,
+      "h": 628,
+      "layout": "clean",
+      "size": "1536x1024",
+      "direction": "Clean landscape with a central product and clear lateral breathing room. No logo.",
+      "placement": "Google display · 1.91:1"
+    },
+    "linkedin": {
+      "w": 1200,
+      "h": 628,
+      "layout": "right",
+      "size": "1536x1024",
+      "direction": "Natural light editorial portrait with product near center, neutral background.",
+      "placement": "LinkedIn · 1.91:1"
+    },
+    "3x1": {
+      "w": 2400,
+      "h": 800,
+      "layout": "left",
+      "size": "1536x1024",
+      "direction": "Panoramic tabletop, entire product within middle half of height.",
+      "placement": "Website · internal"
+    }
+  }
+}

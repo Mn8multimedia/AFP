@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Savia · Campaign review</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 2rem 5vw 5rem;
+      background: #fff9e9;
+      color: #073b30;
+      font: 16px/1.5 system-ui;
+      max-width: 1650px;
+    }
+    header,
+    nav,
+    .row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    header {
+      justify-content: space-between;
+      border-bottom: 1px solid #073b3040;
+      padding-bottom: 18px;
+    }
+    strong,
+    h1,
+    h2 {
+      font:
+        italic 500 2rem/1 Georgia,
+        serif;
+      letter-spacing: -0.035em;
+    }
+    h1 {
+      font-size: clamp(2.8rem, 6vw, 6rem);
+      margin: 32px 0 18px;
+      text-wrap: balance;
+    }
+    h2 {
+      margin: 12px 0;
+    }
+    a {
+      color: inherit;
+      text-underline-offset: 4px;
+    }
+    button,
+    select,
+    input,
+    textarea,
+    .dl {
+      font: inherit;
+      color: inherit;
+      background: transparent;
+      border: 1px solid #073b3066;
+      padding: 9px 15px;
+      border-radius: 24px;
+      max-width: 100%;
+    }
+    button,
+    select,
+    .dl {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    button:hover,
+    .dl:hover {
+      background: #ffdf57;
+    }
+    button[aria-pressed="true"] {
+      background: #073b30;
+      color: white;
+    }
+    small {
+      font: 600 0.75rem/1.5 system-ui;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 4vw;
+      margin-top: 24px;
+    }
+    section,
+    aside {
+      min-width: 0;
+    }
+    figure {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #eae4d2;
+      padding: 20px;
+      border-radius: 18px;
+      min-height: 440px;
+    }
+    #stage {
+      position: relative;
+      max-width: 100%;
+    }
+    img[hidden] {
+      display: none;
+    }
+    img {
+      display: block;
+      width: 100%;
+    }
+    #after,
+    svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    input {
+      accent-color: #073b30;
+    }
+    input[type="range"] {
+      flex: 1;
+      padding: 0;
+    }
+    textarea {
+      width: 100%;
+      border-radius: 10px;
+    }
+    details {
+      border-top: 1px solid #073b3040;
+      margin-top: 16px;
+      padding: 14px 0 0;
+      overflow-wrap: anywhere;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+    }
+    p {
+      max-width: 65ch;
+    }
+    #feedback {
+      margin: 16px 0 6px;
+    }
+    #notice {
+      color: #873616;
+    }
+    #note {
+      white-space: pre-wrap;
+    }
+    #downloads {
+      margin-top: 12px;
+    }
+    .dl {
+      text-decoration: none;
+    }
+    #rail {
+      margin-top: 18px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    #rail img {
+      height: 92px;
+      width: 88px;
+      object-fit: contain;
+    }
+    #rail button {
+      padding: 8px;
+      border-radius: 10px;
+    }
+    #rail span {
+      display: block;
+      font-size: 0.72rem;
+    }
+    #history {
+      white-space: pre-wrap;
+    }
+    @media (max-width: 800px) {
+      main {
+        display: block;
+      }
+      aside {
+        margin-top: 24px;
+      }
+      figure {
+        min-height: 0;
+        padding: 10px;
+      }
+      body {
+        padding: 16px 4vw;
+      }
+      #rail img {
+        width: 65px;
+        height: 75px;
+      }
+      #rail {
+        gap: 5px;
+      }
+    }
+    #dna {
+      border-block: 1px solid #063b3040;
+      padding: 16px 0;
+      margin: 18px 0;
+    }
+    #dna summary {
+      font: italic 28px Georgia;
+    }
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: 24px;
+    }
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .chips span {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 14px;
+    }
+    .chips i {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid #063b3070;
+    }
+    #marketList p {
+      margin: 8px 0;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #063b3026;
+    }
+    #policyResult {
+      border-left: 4px solid #d2a81d;
+      padding-left: 12px;
+    }
+    #locales {
+      margin-left: auto;
+    }
+    #brandLine {
+      font-size: 15px;
+    }
+  </style>
+  <header>
+    <strong>savia</strong><small>Campaign review · Local</small>
+
+  </header>
+  <h1 id="title">Campaign review</h1>
+  <div class="row">
+    <nav id="products"></nav>
+    <nav id="locales" aria-label="Artwork language"></nav>
+  </div>
+  <details id="dna" hidden>
+    <summary>Brand DNA</summary>
+    <p id="brandLine"></p>
+    <div class="columns">
+      <div>
+        <small>Shared across products</small>
+        <h2 id="family"></h2>
+        <div class="chips" id="colors"></div>
+        <p id="voice"></p>
+        <p id="direction"></p>
+        <a href="brand.json" download>Download brand kit ↓</a>
+      </div>
+      <div>
+        <small>Market copy · review drafts</small>
+        <div id="marketList"></div>
+      </div>
+      <div>
+        <small>Claims policy · compare revisions</small>
+        <p>Compare saved checks without changing artwork or approvals.</p>
+        <div class="row" id="policy"></div>
+        <p id="policyResult" role="status"></p>
+        <p id="policySample"></p>
+        <p>
+          Check the printed wordmark, translation and product shape by eye.
+          Keyword checks cannot confirm these.
+        </p>
+      </div>
+    </div>
+  </details>
+  <div id="rail"></div>
+  <main>
+    <section>
+      <figure>
+        <div id="stage">
+          <img id="before" alt="Original composition" /><img
+            id="after"
+            alt="Optimized version"
+          /><svg id="guides" hidden></svg>
+        </div>
+      </figure>
+      <div class="row" style="margin: 14px 0">
+        <label><input type="checkbox" id="show" /> Show guides</label
+        ><span>PNG</span
+        ><input
+          type="range"
+          id="wipe"
+          aria-label="Comparison divider"
+          value="50"
+        /><select id="fmt" aria-label="Compare format">
+          <option>webp</option>
+          <option>avif</option>
+        </select>
+      </div>
+      <div id="caption"></div>
+      <details>
+        <summary>Compare another composition</summary>
+        <p>
+          Choose an earlier export from this device to inspect below this
+          version.
+        </p>
+        <input
+          type="file"
+          id="alternative"
+          accept="image/png,image/jpeg,image/webp,image/avif"
+        /><img id="prior" alt="Previous composition" hidden />
+      </details>
+    </section>
+    <aside>
+      <small id="source"></small>
+      <h2 id="placement"></h2>
+      <p id="checks"></p>
+      <details>
+        <summary>Brief &amp; art direction</summary>
+        <p id="brief"></p>
+        <p id="note"></p>
+        <button id="copy">Copy source details</button>
+      </details>
+      <details>
+        <summary>Design evidence &amp; review criteria</summary>
+        <div id="rules"></div>
+      </details>
+      <details open>
+        <summary>Creative Arena</summary>
+        <p>
+          Check the crop, product likeness, local context and rights. Decisions
+          stay in this browser.
+        </p>
+        <textarea
+          id="feedback"
+          aria-label="Review note"
+          placeholder="Comment or reason for an override"
+        ></textarea>
+        <div class="row" id="decisions"></div>
+        <p id="notice" role="status"></p>
+        <details>
+          <summary>Creative Library · revision history</summary>
+          <p id="history"></p>
+          <button id="export">Download review JSON</button>
+        </details>
+      </details>
+      <details open>
+        <summary>Delivery measurements</summary>
+        <p id="measured"></p>
+        <label
+          >Projected transfers
+          <input
+            type="number"
+            min="0"
+            id="volume"
+            value="1000"
+            style="width: 130px"
+        /></label>
+        <p id="projected"></p>
+        <div class="row" id="downloads"></div>
+      </details>
+    </aside>
+  </main>
+  <script type="module">
+    const $ = (id) => document.getElementById(id),
+      show = (id, value) => ($(id).textContent = value);
+    document.getElementById("alternative").onchange = (e) => {
+      const img = document.getElementById("prior");
+      URL.revokeObjectURL(img.src);
+      img.hidden = !e.target.files.length;
+      if (!img.hidden) img.src = URL.createObjectURL(e.target.files[0]);
+    };
+    const data = await fetch("manifest.json").then((r) => r.json()),
+      { items, brief, design } = data;
+    const kit = data.brand;
+    function brandView(r) {
+      if (!kit) return;
+      $("dna").hidden = false;
+      const family = kit.families[r.product],
+        g = kit.global;
+      show("family", family.name);
+      show(
+        "brandLine",
+        kit.status + " · v" + kit.version + " · " + kit.purpose,
+      );
+      show(
+        "voice",
+        g.voice + " " + g.type + ". Shared wordmark “" + g.wordmark + "”.",
+      );
+      show(
+        "direction",
+        family.setting + " " + family.motion + " " + g.photography,
+      );
+      $("colors").replaceChildren();
+      for (const [name, value] of Object.entries({
+        Ink: g.ink,
+        Paper: g.paper,
+        Accent: family.accent,
+      })) {
+        const chip = document.createElement("span"),
+          dot = document.createElement("i");
+        dot.style.backgroundColor = value;
+        chip.append(dot, name + " " + value);
+        $("colors").append(chip);
+      }
+      $("locales").replaceChildren();
+      for (const alt of items.filter(
+        (i) => i.product === r.product && i.slot === r.slot,
+      )) {
+        button(
+          "locales",
+          alt.locale === "en" ? "English" : "Español · MX",
+          () => {
+            item = alt;
+            render();
+          },
+          r === alt,
+        );
+      }
+    }
+    if (kit) {
+      for (const [code, m] of Object.entries(kit.markets)) {
+        const line = document.createElement("p"),
+          copy = document.createElement("span");
+        copy.lang = code;
+        copy.textContent = brief.message[code] || m.copy;
+        line.append(
+          m.region + " · ",
+          copy,
+          document.createElement("br"),
+          m.review,
+        );
+        if (m.alternative)
+          line.append(
+            document.createElement("br"),
+            "Draft option · " + m.alternative,
+          );
+        $("marketList").append(line);
+      }
+      function compareRules(proposed) {
+        $("policy").replaceChildren();
+        button(
+          "policy",
+          "v" + kit.version,
+          () => compareRules(false),
+          !proposed,
+        );
+        button(
+          "policy",
+          "Try v" + kit.proposal.version,
+          () => compareRules(true),
+          proposed,
+        );
+        const flagged = proposed
+          ? items.filter((i) => i.proposedIssues.length)
+          : [];
+        show(
+          "policyResult",
+          flagged.length +
+            " of " +
+            items.length +
+            " ads flagged. " +
+            flagged
+              .map(
+                (i) =>
+                  i.name +
+                  " " +
+                  i.slot +
+                  " " +
+                  i.locale +
+                  " · " +
+                  i.proposedIssues.join(" "),
+              )
+              .join(" "),
+        );
+        const demo = proposed ? kit.example.proposed : kit.example.current;
+        show(
+          "policySample",
+          "Test copy only · “" +
+            kit.example.copy +
+            "” " +
+            (demo.join(" ") ||
+              "No listed term detected. This is not approval."),
+        );
+      }
+      compareRules(false);
+    }
+    let item = items[0],
+      key = "af.arena." + brief.campaign_id,
+      reviews = JSON.parse(localStorage.getItem(key) || "[]");
+    const path = (r) =>
+        r.product + "/" + r.slot + "/" + (kit ? r.locale + "/" : ""),
+      current = () =>
+        reviews.filter(
+          (e) =>
+            e.product === item.product &&
+            e.slot === item.slot &&
+            (e.locale || "en") === item.locale,
+        );
+    function button(parent, label, fn, active = false) {
+      const b = document.createElement("button");
+      b.textContent = label;
+      b.onclick = fn;
+      b.setAttribute("aria-pressed", active);
+      $(parent).append(b);
+      return b;
+    }
+    function download(label, url) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "";
+      a.className = "dl";
+      a.textContent = label;
+      $("downloads").append(a);
+    }
+    function compare() {
+      const fmt = $("fmt").value,
+        f = item.files[fmt],
+        orig = item.files.png.bytes,
+        delta = orig - f.bytes;
+      $("after").src = path(item) + "art." + fmt;
+      $("after").style.clipPath = "inset(0 0 0 " + $("wipe").value + "%)";
+      show(
+        "measured",
+        orig.toLocaleString() +
+          " B PNG → " +
+          f.bytes.toLocaleString() +
+          " B " +
+          fmt.toUpperCase() +
+          " · " +
+          f.saving +
+          "% smaller · RGB RMSE " +
+          f.rgb_rmse,
+      );
+      show(
+        "projected",
+        ((Math.max(0, $("volume").value) * delta) / 1e6).toLocaleString() +
+          " MB estimated savings at this volume.",
+      );
+    }
+    function render() {
+      const r = item,
+        history = current(),
+        status = history
+          .filter(
+            (e) =>
+              e.hash === r.files.png.sha256 &&
+              e.master === r.sha256 &&
+              e.version === design.version &&
+              e.brandHash === r.brandHash,
+          )
+          .at(-1)?.status;
+      for (const id of ["products", "rail", "downloads", "decisions"])
+        $(id).replaceChildren();
+      for (const p of brief.products.filter((p) =>
+        items.some((i) => i.product === p.id),
+      ))
+        button(
+          "products",
+          kit ? kit.families[p.id].name : p.name,
+          () => {
+            item =
+              items.find(
+                (i) =>
+                  i.product === p.id &&
+                  i.slot === r.slot &&
+                  i.locale === r.locale,
+              ) || items.find((i) => i.product === p.id);
+            render();
+          },
+          r.product === p.id,
+        );
+      for (const i of items.filter(
+        (i) => i.product === r.product && i.locale === r.locale,
+      )) {
+        const b = button(
+          "rail",
+          i.slot.replace("x", ":"),
+          () => {
+            item = i;
+            render();
+          },
+          r === i,
+        );
+        const img = new Image();
+        img.alt = "";
+        img.src = path(i) + "art.webp";
+        b.prepend(img);
+      }
+      brandView(r);
+      show("title", r.message);
+      $("title").lang = r.locale;
+      show("source", r.origin + " · " + r.width + " × " + r.height);
+      show("placement", r.placement);
+      if (kit)
+        show(
+          "source",
+          $("source").textContent + " · " + kit.markets[r.locale].review,
+        );
+      show(
+        "brief",
+        brief.market.region + " · " + brief.audience + " · " + r.direction,
+      );
+      show(
+        "note",
+        [
+          r.model,
+          r.prompt || "Supplied master. Original prompt unknown.",
+          r.bytes + " B",
+          r.sha256,
+        ]
+          .filter(Boolean)
+          .join("\n"),
+      );
+      $("copy").onclick = async () => {
+        await navigator.clipboard.writeText($("note").textContent);
+        show("notice", "Copied source details.");
+      };
+      $("stage").style.width = "min(100%, " + (65 * r.w) / r.h + "vh)";
+      $("before").src = path(r) + "art.png";
+      show(
+        "checks",
+        r.w +
+          " × " +
+          r.h +
+          " · " +
+          (r.boxes.length
+            ? "Copy fits · contrast " +
+              r.contrast +
+              " to 1 · label " +
+              r.boxes[0][4] +
+              " px / headline " +
+              r.boxes[1][4] +
+              " px"
+            : "No added copy · headline and description separate") +
+          " · Decoded " +
+          Object.keys(r.files).join(", ") +
+          " · " +
+          r.review,
+      );
+      const svg = $("guides");
+      svg.setAttribute("viewBox", "0 0 " + r.w + " " + r.h);
+      svg.innerHTML =
+        '<g fill="none" stroke="#00eaff" stroke-width="4"><rect x="5%" y="5%" width="90%" height="90%"/>' +
+        [1, 2]
+          .map(
+            (n) =>
+              '<path d="M ' +
+              (r.w * n) / 3 +
+              " 0 v " +
+              r.h +
+              " M 0 " +
+              (r.h * n) / 3 +
+              " h " +
+              r.w +
+              '"/>',
+          )
+          .join("") +
+        r.boxes
+          .map(
+            ([x, y, w, h]) =>
+              '<rect stroke="#ce2758" x="' +
+              x +
+              '" y="' +
+              y +
+              '" width="' +
+              w +
+              '" height="' +
+              h +
+              '"/>',
+          )
+          .join("") +
+        "</g>";
+      $("show").onchange = () => {
+        svg.style.display = $("show").checked ? "block" : "none";
+        show(
+          "caption",
+          $("show").checked
+            ? "Internal 5% inset and thirds in cyan. Text bounds in red. Platform safe zones require separate review."
+            : "Drag to compare the composition on the left with the web file on the right.",
+        );
+      };
+      $("show").onchange();
+      compare();
+      $("feedback").value = "";
+      for (const action of [
+        "Favorite",
+        "Reject",
+        "Comment",
+        "Override",
+        "Approve",
+      ])
+        button(
+          "decisions",
+          action,
+          () => {
+            const reason = $("feedback").value.trim();
+            if (["Override", "Comment"].includes(action) && !reason)
+              return show("notice", "Please add a reason or comment first.");
+            reviews = JSON.parse(localStorage.getItem(key) || "[]");
+            reviews.push({
+              product: r.product,
+              slot: r.slot,
+              hash: r.files.png.sha256,
+              master: r.sha256,
+              version: design.version,
+              brandHash: r.brandHash,
+              locale: r.locale,
+              action,
+              status: action === "Comment" ? status : action,
+              reason,
+              time: new Date().toISOString(),
+            });
+            try {
+              localStorage.setItem(key, JSON.stringify(reviews));
+            } catch {
+              reviews.pop();
+              return show(
+                "notice",
+                "Storage unavailable. Export your review before continuing.",
+              );
+            }
+            render();
+          },
+          action === status,
+        );
+      show("notice", status || "Awaiting review");
+      show(
+        "history",
+        history
+          .map(
+            (e) =>
+              e.time +
+              " · " +
+              e.hash.slice(0, 8) +
+              " · " +
+              e.action +
+              " " +
+              e.reason,
+          )
+          .join("\n") || "No decisions yet.",
+      );
+      if (status === "Approve" && r.slot !== "google") {
+        for (const ext of Object.keys(r.files))
+          download(ext.toUpperCase(), path(r) + "art." + ext);
+      } else if (r.slot === "google") {
+        download("Copy", path(r) + "copy.json");
+        show("notice", "Google art held for clean-source review.");
+      } else show("downloads", "Approve to show delivery links.");
+    }
+    for (const [kind, ref, text] of design.rules) {
+      const p = document.createElement("p");
+      p.textContent = kind + " · " + text + " ";
+      if (design.sources[ref]) {
+        const a = document.createElement("a");
+        a.href = design.sources[ref];
+        a.textContent = ref;
+        p.append(a);
+      }
+      $("rules").append(p);
+    }
+    $("export").onclick = () => {
+      const a = document.createElement("a");
+      a.download = "review.json";
+      a.href = URL.createObjectURL(
+        new Blob([JSON.stringify({ data, reviews }, null, 2)], {
+          type: "application/json",
+        }),
+      );
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    $("wipe").oninput = $("volume").oninput = $("fmt").onchange = compare;
+    render();
+  </script>
+</html>

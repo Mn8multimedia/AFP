@@ -1,0 +1,45 @@
+{
+  "id": "savia",
+  "version": "1.0.0",
+  "status": "Working draft · internal guidelines",
+  "purpose": "Make everyday care feel considered.",
+  "global": {
+    "wordmark": "savia",
+    "protected": ["Savia", "Savia Citrus", "Savia Casa Viva"],
+    "ink": "#063b30",
+    "paper": "#fff8e6",
+    "type": "Serif headline · sans serif product label",
+    "voice": "Warm, precise and concrete. Describe one everyday moment. Avoid guilt and exaggerated promises.",
+    "photography": "Soft natural light, tactile materials and room for copy. Preserve the original packaging and check labels against the reference.",
+    "evidence": ["carbon neutral", "plastic-free", "non-toxic", "compostable", "sin plástico", "no tóxico", "carbono neutro", "100%"]
+  },
+  "proposal": {"version":"1.1.0", "additionalEvidence":["biodegradable", "biodegradables"]},
+  "families": {
+    "citrus_cleaner": {
+      "name":"Savia Citrus", "accent":"#ffdf57",
+      "setting":"Sunlit kitchen, citrus peel and cool water.",
+      "motion":"Quick splash, then hold on the bottle.",
+      "labels":{"es-MX":"Limpiador cítrico multiusos"}
+    },
+    "hibiscus_wash": {
+      "name":"Savia Bloom", "accent":"#b33543",
+      "setting":"Crimson hibiscus, copper and warm stone.",
+      "motion":"Follow the water droplets from the petals to the bottle.",
+      "labels":{"es-MX":"Gel de baño de hibisco"}
+    },
+    "bamboo_toothbrush": {
+      "name":"Savia Casa Viva", "accent":"#c8553d",
+      "setting":"Warm stone, bamboo and a quiet courtyard.",
+      "motion":"Slow reveal with moving light and a gentle ripple.",
+      "labels":{"es-MX":"Cepillo de dientes de bambú"}
+    }
+  },
+  "markets": {
+    "en":{"region":"United States","copy":"Fresh starts, every day.","review":"English source"},
+    "es-MX":{"region":"Mexico","copy":"Un nuevo comienzo cada día.","review":"Brief copy · native review needed","alternative":"Cada día, un comienzo fresco."},
+    "pt-BR":{"region":"Brazil","copy":"Todo dia, um recomeço fresquinho.","review":"Proposed · native review needed"},
+    "fr-FR":{"region":"France","copy":"Chaque jour, un nouveau souffle.","review":"Proposed · native review needed"},
+    "de-DE":{"region":"Germany","copy":"Jeden Tag ein frischer Start.","review":"Proposed · native review needed"},
+    "ja-JP":{"region":"Japan","copy":"毎日が、すがすがしいはじまり。","review":"Proposed · native review needed"}
+  }
+}
