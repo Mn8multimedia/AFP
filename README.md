@@ -20,7 +20,7 @@ Created by Anthony Bonnet
 ## What changed since December 21
 
 - The live site at <https://enkaiinteractive.com/CAS/> now serves the second version of the Studio. The first version is kept whole in a private backup.
-- A flagship presentation plays the owner's own soundtrack and voice-over. Sound starts on the first click, key press or tap and can be muted.
+- The flagship presentation adds an original soundtrack and voice-over. Sound starts on the first click, key press or tap, and can be muted.
 - The lemonlimey sequence was rebuilt: a shorter kaleidoscope sequence, a tall can with condensation rising through the centre, a scroll-driven orbit and exit, a smoother label change and a closer, moving close-up.
 - Bloom, Citrus and Casa Viva gained kaleidoscope sequences later in their presentations. Pages say "presentation" where they said "film". Spanish still says "película".
 - The flagship has a "Material studio" chapter. The bamboo pages say how the assets were made; see [Where the assets come from](#where-the-assets-come-from).
