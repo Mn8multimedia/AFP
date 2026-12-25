@@ -1,3 +1,9 @@
+> ## Updated December 24-25, 2026: start with the improved version
+> This is the improved version of the December 21 submission and the one to review first.
+> **[Open the improved live showcase](https://enkaiinteractive.com/CAS/)** · [Flagship presentation with soundtrack](https://enkaiinteractive.com/CAS/lab/flagship.html) · [What changed since December 21](#what-changed-since-december-21) · [Gallery](#showcase-gallery) · [Reviewer notes](#reviewer-notes)
+>
+> <sub>Looking for the original? The December 21, 2026 submission is archived here: [submission-2026-12-21](https://github.com/Mn8multimedia/AFP/tree/submission-2026-12-21). The public history of this repository starts on December 22; the December 21 original is preserved in that archive.</sub>
+
 # Creative Automation Studio
 
 [**Open the live Studio**](https://enkaiinteractive.com/CAS/) · [Explore the illustrated walkthrough](https://enkaiinteractive.com/CAS/guide.html) · [Browse campaign exports](https://enkaiinteractive.com/CAS/run/index.html)
@@ -10,6 +16,30 @@
 
 *Savia Citrus · Savia Bloom · Casa Viva*  
 Created by Anthony Bonnet
+
+## What changed since December 21
+
+- The live site at <https://enkaiinteractive.com/CAS/> now serves the second version of the Studio. The first version is kept whole in a private backup.
+- A flagship presentation plays the owner's own soundtrack and voice-over. Sound starts on the first click, key press or tap and can be muted.
+- The lemonlimey sequence was rebuilt: a shorter kaleidoscope sequence, a tall can with condensation rising through the centre, a scroll-driven orbit and exit, a smoother label change and a closer, moving close-up.
+- Bloom, Citrus and Casa Viva gained kaleidoscope sequences later in their presentations. Pages say "presentation" where they said "film". Spanish still says "película".
+- The flagship has a "Material studio" chapter. The bamboo pages say how the assets were made; see [Where the assets come from](#where-the-assets-come-from).
+- Internal notes and evidence files were removed from the public package.
+
+The original automation exercise covers three products and 18 localized posts. The expanded live experience adds SAVIA lemonlimey as a fourth showcase.
+
+Checked: every changed file was fetched back over HTTPS from the live site and matched its release hash (81 of 81 on December 25), and an independent QA pass found no blocking defect. Not claimed: owner sign-off on every sequence, or testing on real phones, Safari or Firefox. Music and voice rights are covered in [one section below](#music-and-voice-rights).
+
+## Showcase gallery
+
+Stills from the live site at <https://enkaiinteractive.com/CAS/>, captured on December 25, 2026 at 1920x1080. Click a thumbnail for the full-size image.
+
+<table>
+<tr><td align="center" valign="top"><a href="docs/gallery/full/lemonlimey-hero.jpg"><img src="docs/gallery/thumb/lemonlimey-hero.jpg" width="260" alt="Lemonlimey flagship: the opening, a close look at the can top"></a><br><sub>Lemonlimey flagship: the opening, a close look at the can top</sub></td><td align="center" valign="top"><a href="docs/gallery/full/lemonlimey-canception.jpg"><img src="docs/gallery/thumb/lemonlimey-canception.jpg" width="260" alt="Lemonlimey flagship: Canception"></a><br><sub>Lemonlimey flagship: Canception</sub></td><td align="center" valign="top"><a href="docs/gallery/full/lemonlimey-can-light.jpg"><img src="docs/gallery/thumb/lemonlimey-can-light.jpg" width="260" alt="Lemonlimey flagship: the can in light"></a><br><sub>Lemonlimey flagship: the can in light</sub></td></tr>
+<tr><td align="center" valign="top"><a href="docs/gallery/full/lemonlimey-product-reveal.jpg"><img src="docs/gallery/thumb/lemonlimey-product-reveal.jpg" width="260" alt="Lemonlimey flagship: product reveal"></a><br><sub>Lemonlimey flagship: product reveal</sub></td><td align="center" valign="top"><a href="docs/gallery/full/material-studio.jpg"><img src="docs/gallery/thumb/material-studio.jpg" width="260" alt="Material studio chapter of the flagship"></a><br><sub>Material studio chapter of the flagship</sub></td><td align="center" valign="top"><a href="docs/gallery/full/material-lab.jpg"><img src="docs/gallery/thumb/material-lab.jpg" width="260" alt="Material Lab: image to PBR material"></a><br><sub>Material Lab: image to PBR material</sub></td></tr>
+<tr><td align="center" valign="top"><a href="docs/gallery/full/bamboo-visualizer.jpg"><img src="docs/gallery/thumb/bamboo-visualizer.jpg" width="260" alt="Bamboo Visualizer"></a><br><sub>Bamboo Visualizer</sub></td><td align="center" valign="top"><a href="docs/gallery/full/bamboo-grove.jpg"><img src="docs/gallery/thumb/bamboo-grove.jpg" width="260" alt="Living bamboo grove"></a><br><sub>Living bamboo grove</sub></td><td align="center" valign="top"><a href="docs/gallery/full/bloom.jpg"><img src="docs/gallery/thumb/bloom.jpg" width="260" alt="Savia Bloom"></a><br><sub>Savia Bloom</sub></td></tr>
+<tr><td align="center" valign="top"><a href="docs/gallery/full/citrus.jpg"><img src="docs/gallery/thumb/citrus.jpg" width="260" alt="Savia Citrus"></a><br><sub>Savia Citrus</sub></td><td align="center" valign="top"><a href="docs/gallery/full/casa-viva.jpg"><img src="docs/gallery/thumb/casa-viva.jpg" width="260" alt="Casa Viva"></a><br><sub>Casa Viva</sub></td><td align="center" valign="top"><a href="docs/gallery/full/casa-viva-ritual.jpg"><img src="docs/gallery/thumb/casa-viva-ritual.jpg" width="260" alt="Casa Viva: bamboo toothbrush"></a><br><sub>Casa Viva: bamboo toothbrush</sub></td></tr>
+</table>
 
 ## What this exercise tests
 
@@ -116,3 +146,92 @@ Pillow renders text separately from the photograph. The layout uses Georgia and 
 Use `--export outputs` for campaign folders or `--export hub` for a local Studio snapshot. These are the two supported destinations. Keep credentials, prompts, customer exports and review history private.
 
 [Release checklist](RELEASE.md) · [Live Studio](https://enkaiinteractive.com/CAS/)
+
+## Why the bamboo generator is here
+
+The Bamboo Visualizer (<https://enkaiinteractive.com/CAS/lab/bamboo.html>) and the living bamboo grove (<https://enkaiinteractive.com/CAS/lab/bamboo-cl1/index.html>) show bamboo, the material behind the Casa Viva toothbrush, as an adjustable 3D object and as a living scene. They answer a production question: once images and models exist, can a team inspect them in 3D and adjust the material before a campaign is built from them? The Material Lab (<https://enkaiinteractive.com/CAS/lab/>) turns a source image into physically based material maps that a reviewer can preview on a model.
+
+## Where the assets come from
+
+The showcases mix three kinds of asset. They are listed here as the site's own credits record them (the lemonlimey flagship has a "CC Attribution and credits" dialog). "Not recorded" means no licence or tool is written down in the project files.
+
+**AI-generated**
+
+| Asset | Source |
+| --- | --- |
+| Bloom, Citrus and Casa Viva images and 3D models | Custom generative AI images and 3D models. The specific generators are not recorded. |
+| Casa Viva plumeria flowers | A supplied AI-generated cutout plus procedural Three.js flowers. Licence not recorded. |
+| Lemonlimey campaign imagery (style frames wrapped onto the can) | Generated style frames supplied by the studio. Licence not recorded. |
+| Lemons and limes | The studio's own 3D model, built from an AI-generated picture; the limes are the lemon recoloured. Licence not recorded. |
+
+**Procedural, made in code**
+
+| Asset | Source |
+| --- | --- |
+| Both cans (Sleek and Standard, 355 ml) | Modelled in code from hand-entered profiles. No third-party model is used. |
+| Condensation and liquid sculpture | Procedural. |
+| Sound effects and ambience | Synthesised for the showcase. |
+| Layout, typography and exports | Deterministic code, not AI. |
+
+**Third-party and openly licensed**
+
+| Asset | Author and licence |
+| --- | --- |
+| Bamboo model in the grove and flagship (chosen for its permissive licence) | ["Bamboo" by arthur](https://sketchfab.com/3d-models/bamboo-b2e6f889630e4ab593376a151836a3e1) ([profile](https://sketchfab.com/Arthur_mf)), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/). Modified: simplified into levels of detail, textures re-encoded to AVIF, mesh data compressed. |
+| Forest ground and leaf textures | ambientCG [Ground037](https://ambientcg.com/view?id=Ground037), [Ground068](https://ambientcg.com/view?id=Ground068) and [Foliage001](https://ambientcg.com/view?id=Foliage001), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Resized and re-encoded. |
+| three.js | [MIT](https://github.com/mrdoob/three.js/blob/dev/LICENSE) |
+| Fraunces and DM Sans fonts | SIL Open Font License 1.1 |
+
+**Not recorded**
+
+- Packaging artwork and campaign pictures supplied by the studio: licence not recorded.
+- The Material studio botanicals (bamboo sprigs, silver dollar), carried over from the earlier SAVIA studio: licence not recorded.
+- Which tool produced the bamboo source images used for the material maps: not recorded.
+
+The Studio makes no paid generation requests.
+
+## Music and voice rights
+
+- **Music:** the flagship plays the owner's own "Botanical Awakening" track, made with Suno while the owner held a paid Suno subscription. The specific plan and its terms are not recorded in this repository.
+- **Narration:** English, Mexican Spanish and other languages use the Kokoro v1.0 voice model (voice `af_heart`), run locally. Its licence is not recorded in the project files.
+
+## Reviewer notes
+
+### Adobe minimum requirements
+
+Ten of the eleven minimum requirements are met and were checked by running the code. One, generating missing assets with a GenAI image model, is implemented but has no live output. Missing-asset behavior was tested with offline placeholders and simulated provider responses.
+
+| # | Requirement | Where to see it | Status |
+| --- | --- | --- | --- |
+| M1 | Brief in YAML or JSON, two or more products | `briefs/collection.yaml` (3 products); validation in `pipeline/schema.py` | Met |
+| M2 | Target region and market | market block in the brief (Mexico, es-MX) | Met |
+| M3 | Target audience | `audience` field (urban parents); a missing audience is rejected | Met |
+| M4 | Campaign message | per-product message dictionary, English required | Met |
+| M5 | Accept and reuse input assets | `pipeline/assets.py`; the Savia run reuses supplied artwork with zero provider attempts, recorded in the manifest | Met |
+| M6 | Generate missing assets with a GenAI image model | `pipeline/providers.py` (OpenAI adapter, paid gate, retries, cache) | Partial: no live output yet |
+| M7 | At least three aspect ratios | 1:1, 9:16, 16:9; a December 25 clean run produced 18 core PNGs | Met |
+| M8 | Campaign message on the final posts | Separate English and Mexican Spanish exports, each with its localized campaign message; see `run/index.html` | Met; the product label stays English |
+| M9 | Runs locally | see "Run from the repository root" | Met |
+| M10 | Outputs organised by product and ratio | `outputs/<campaign>/<product>/<ratio>/<locale>.png` plus `manifest.json` with hashes | Met |
+| M11 | README with run steps, example, decisions, limits | this README and `START_HERE.md` | Met |
+
+One item a reviewer should know (music and voice rights are in [their own section](#music-and-voice-rights)):
+
+- **M6, GenAI image generation: Partial.** The OpenAI adapter, its paid-request gate, retries and cache are implemented and tested with simulated responses. The demonstrated campaign exports use supplied artwork. Missing-asset behavior was tested with offline placeholders and simulated provider responses; live API image generation remains unverified.
+
+### Beyond the brief: where to try each
+
+- Creative Director interface (copy, logos, fonts, colours, layout, artwork, scene timing, music, checkpoints, restore): <https://enkaiinteractive.com/CAS/?workspace>
+- Multi-language voice-over swapping (sessions by product, language and format; take comparison): <https://enkaiinteractive.com/CAS/?workspace&step=voice>
+- Custom AI music: the flagship presentation plays the owner's own "Botanical Awakening" track (rights: [see above](#music-and-voice-rights)). Sound starts on the first click: <https://enkaiinteractive.com/CAS/lab/flagship.html>
+- AI image to 3D model workflow (image-to-model examples, GLB previews, optimized-asset comparisons): <https://enkaiinteractive.com/CAS/features.html>, and the Material Lab at <https://enkaiinteractive.com/CAS/lab/>
+- Immersive WebGL showcases: lemonlimey flagship (link above), [Bloom](https://enkaiinteractive.com/CAS/review89/s/CAS/bloom/r2.html?study=a&lang=en), [Citrus](https://enkaiinteractive.com/CAS/review89/s/r07.html?lang=en), [Casa Viva](https://enkaiinteractive.com/CAS/review89/s/casa82.html?experience=casa-viva&lang=en)
+- Material Studio: the "Material studio" chapter of the lemonlimey flagship presentation, with its viewport controls. It is a chapter of the flagship page, not the separate Material Lab page.
+- Studio (campaign gallery, review, export): <https://enkaiinteractive.com/CAS/> and locally via `START_HERE.md`.
+- 48-placement arena: the "Creative Arena" control in the Studio workspace. A clean clone writes 48 arena PNGs under `outputs/arena`.
+
+### Clean-clone run
+
+On a fresh clone (Windows 11, Python 3.12.2, Node 24.12.0, npm 11.6.2): `pip install -r requirements.txt` exit 0; `python -m pipeline briefs/collection.yaml --resolve mock --export outputs` exit 0 with 18 core PNGs; `python -m pytest -q` 74 passed in 26.6 s; `npm ci --prefix frontend` exit 0 with 0 vulnerabilities; `python bootstrap.py --studio` exit 0; the preview served the gallery, three `?pitch=` routes and `run/index.html` with HTTP 200.
+
+Not run: `npm run qa` and the Playwright browser install, macOS or Linux, and the live OpenAI example, which needs a key and permission. No paid request was made.

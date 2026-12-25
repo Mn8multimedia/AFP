@@ -1,6 +1,12 @@
+> ## Updated December 24-25, 2026: start with the improved version
+> This is the improved version of the December 21 submission and the one to review first.
+> **[Open the improved live showcase](https://enkaiinteractive.com/CAS/)** · [Flagship presentation with soundtrack](https://enkaiinteractive.com/CAS/lab/flagship.html) · [What changed since December 21](README.md#what-changed-since-december-21) · [Gallery](README.md#showcase-gallery) · [Reviewer notes](README.md#reviewer-notes)
+>
+> <sub>Looking for the original? The December 21, 2026 submission is archived here: [submission-2026-12-21](https://github.com/Mn8multimedia/AFP/tree/submission-2026-12-21). The public history of this repository starts on December 22; the December 21 original is preserved in that archive.</sub>
+
 # Launch Creative Automation Studio
 
-[Watch the demo](docs/demo.mp4) · [Read the captions](docs/demo.srt) · [Run the Python pipeline](README.md#run-from-the-repository-root)
+[**Watch the 3:26 campaign walkthrough**](https://enkaiinteractive.com/CAS/studio89/presentation.mp4) · [Captions (VTT)](https://enkaiinteractive.com/CAS/studio89/presentation.vtt) · [Run the Python pipeline](README.md#run-from-the-repository-root)
 
 ## Run the presentations
 
